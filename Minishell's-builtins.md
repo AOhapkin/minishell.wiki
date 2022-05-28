@@ -28,9 +28,15 @@ pwd возвращает имя рабочей директории.
 Удаляет переменную из окружения командной оболочки.
 
 `[paul@RHEL4b ~]$ MyVar=8472`
+
 `[paul@RHEL4b ~]$ echo $MyVar`
+
 `8472`
+
 `[paul@RHEL4b ~]$ unset MyVar`
+
 `[paul@RHEL4b ~]$ echo $MyVar`
+
 ``
+
 `[paul@RHEL4b ~]$`
